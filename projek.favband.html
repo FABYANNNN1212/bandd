@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My fav band</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            padding: 30px 15px;
+        }
+
+        /* JUDUL WEBSITE */
+        .judul-utama {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .judul-utama h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .judul-utama p {
+            color: #9e0909;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* BOX */
+        .box {
+            background: #400404;
+            border-radius: 20px;
+            padding: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px rgba(236, 4, 4, 0.5);
+        }
+
+        /* FOTO */
+        .box img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            display: block;
+        }
+
+        /* JUDUL FOTO */
+        .box h2 {
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+
+        /* ISI */
+        .box p {
+            color: #f1000082;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* MUSIC PLAYER */
+        .music {
+            background: #292929;
+            padding: 12px;
+            border-radius: 15px;
+        }
+
+        .music-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .music-icon {
+            width: 45px;
+            height: 45px;
+            background: #444;
+            border-radius: 10px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 22px;
+            margin-right: 10px;
+        }
+
+        .music-title {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .music-subtitle {
+            color: #888;
+            font-size: 12px;
+            margin-top: 3px;
+        }
+
+        audio {
+            width: 100%;
+            height: 38px;
+        }
+
+        /* TOMBOL SCROLL */
+        .scroll-button {
+            display: block;
+            margin: 10px auto 30px;
+
+            background: white;
+            color: black;
+
+            border: none;
+            border-radius: 50px;
+
+            padding: 12px 25px;
+
+            font-size: 15px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        .scroll-button:hover {
+            transform: scale(1.05);
+        }
+
+        /* TOMBOL KE ATAS */
+        .top-button {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+
+            width: 50px;
+            height: 50px;
+
+            border: none;
+            border-radius: 50%;
+
+            background: white;
+            color: black;
+
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        /* HP */
+        @media (max-width: 600px) {
+
+            body {
+                padding: 20px 10px;
+            }
+
+            .judul-utama h1 {
+                font-size: 27px;
+            }
+
+            .box img {
+                height: 250px;
+            }
+
+            .box h2 {
+                font-size: 21px;
+            }
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            background: #000;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body id="atas">
+
+    <!-- JUDUL -->
+    <div class="judul-utama">
+        <h1>MY FAVORITE BAND 🎵</h1>
+        <p>Keseimbangan moshpit dan berselancar</p>
+    </div>
+
+
+    <div class="container">
+
+
+        <!-- ================= FOTO 1 ================= -->
+
+        <div class="box">
+
+            <img src="thepanturas.jpg" alt="Foto 1">
+
+            <h2>The Panturas</h2>
+
+            <p>
+                The Panturas merupakan sebuah grup musik Indonesia asal Jatinangor,
+             Kabupaten Sumedang, Jawa Barat. The Panturas dibentuk pada tahun 2015 
+              oleh Abyan Nabilio, Surya Fikri, Bagus Patria dan Rizal Taufik. Sepanjang kariernya 
+              mereka sudah merilis sebanyak dua album.
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">
+                        🎵
+                    </div>
+
+                    <div>
+                        <div class="music-title">
+                            All i Want
+                        </div>
+
+                        <div class="music-subtitle">
+                            The Panturas
+                        </div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="The Panturas - All I Want (Official Lyric Video).mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- TOMBOL SCROLL -->
+        <button class="scroll-button" onclick="scrollDown()">
+            ↓ Lihat berikutnya
+        </button>
+
+
+        <!-- ================= FOTO 2 ================= -->
+
+        <div class="box">
+
+            <img src="kelompok-penerbang-roket.jpg" alt="Foto 2">
+
+            <h2>KPR (kelompok penerbang roket)</h2>
+
+            <p>
+                Kelompok Penerbang Roket merupakan band asal Jakarta yang dibentuk pada tahun 2011.
+             Band ini beranggotakan John Paul Patton (vokal utama/bass), Rey Marshall (gitar/vokal latar) 
+             dan I Gusti Vikranta (drum/vokal latar). Nama band ini terinspirasi dari judul lagu "Mencarter Roket"
+            milik Duo Kribo. Musik yang mereka ciptakan terpengaruh oleh band-band seperti Led Zeppelin, Deep Purple,
+            Black Sabbath, Hawkwind, dan Pink Floyd.
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Mati Muda</div>
+                        <div class="music-subtitle">Kelompok Penerbang Roket</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Mati-Muda.mp3">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 3 ================= -->
+
+        <div class="box">
+
+            <img src="thejansen.jpg" alt="Foto 3">
+
+            <h2>The Jansen</h2>
+
+            <p>
+                 The Jansen dibentuk pada tahun 2015 di Kota Bogor, Jawa Barat, oleh dua saudara, 
+                Cintarama Bani Satria dan Adji Pamungkas. Nama band ini terinspirasi dari lagu "Hey Jansen" 
+                yang dipopulerkan oleh band punk-rock lokal, The Kuda .Awalnya, personel band terdiri dari 
+                Cintarama (vokal/gitar), Adji (bass), dan Aduy (drum), kemudian pada 2022 bergabung Nina Karina
+                 sebagai vokalis dan gitaris 
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Ku Bukan Mesin Lotremu</div>
+                        <div class="music-subtitle">The Jansen</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Lirik lagu The Jansen - Ku Bukan Mesin Lotremu.mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 4 ================= -->
+
+        <div class="box">
+
+            <img src="R.jpg" alt="Foto 4">
+
+            <h2>TabrakLari</h2>
+
+            <p>
+                Tabrak Lari adalah band punk yang berasal dari Tangerang, Indonesia.
+                 Band ini dikenal dengan genre fastcore yang mengusung tema keseharian dengan
+                 musik hardcore punk. Tabrak Lari memiliki lirik yang humoris dan mengundang tawa,
+                 serta dikenal dengan gaya musik yang keras dan kocak. Band ini terdiri dari tiga pemuda,
+                 Lutap (vokal), Yoga Ghafara (gitar), dan Teguh Kurniawan (drum), dan dilebeli oleh Roaches Records.
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Mars TabrakLari</div>
+                        <div class="music-subtitle">TabrakLari</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Mars Tabraklari.mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 5 ================= -->
+
+        <div class="box">
+
+            <img src="thejoos.jpg"Foto 5">
+
+            <h2>The Joo's</h2>
+
+            <p>
+                 The Joo's adalah grup musik surf rock asal Ketintang 
+                yang dikenal dengan gaya bermusik unik yang memadukan 
+                elemen religius dengan musik rock. Grup ini terdiri dari 
+                empat personel utama: Cimz (vokal), Bima (bass), Moreno (gitar),
+                dan Melpin (drum).
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Al-Khayin</div>
+                        <div class="music-subtitle">The Joo's</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Al-Khayin.mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 6 ================= -->
+
+        <div class="box">
+
+            <img src="supermanisDead.jpg" alt="Foto 6">
+
+            <h2>Superman is Dead</h2>
+
+            <p>
+                Superman Is Dead (disingkat SID) merupakan sebuah grup musik punk rock yang berasal dari Bali, Indonesia, 
+                bermarkas di Poppies Lane II - Kuta. Grup musik ini beranggotakan 3 pemuda asal Bali yaitu: Bobby Kool (vokalis),
+                Eka Rock (bassist) dan Jerinx (drummer).
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Kuat Kita Bersinar</div>
+                        <div class="music-subtitle">Superman Is Dead</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Superman Is Dead - Kuat Kita Bersinar (Official Audio).mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 7 ================= -->
+
+        <div class="box">
+
+            <img src="20200802043843-2.jpg" alt="Foto 7">
+
+            <h2>The S.I.G.I.T</h2>
+
+            <p>
+                
+                The S.I.G.I.T adalah grup musik Indonesia yang berasal dari Bandung, Indonesia.
+                 The S.I.G.I.T. merupakan salah satu band indie beraliran rock tanah air yang memiliki 
+                 musikalitas yang baik dalam musiknya. Nama The S.I.G.I.T. sendiri memiliki sejarah yang unik,
+                dikarenakan awalnya pemilihan nama S.I.G.I.T. berdasarkan nama ayah dari Rekti (vokalis) 
+                yang bernama Sigit, setelah terbentuk kemudian Rekti mencari arti nama yang lebih keren sehingga 
+                menjadi The S.I.G.I.T. atau memiliki kepanjangan (The Super Insurgent Group of Intemperance Talent).
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">ALL THE TIME</div>
+                        <div class="music-subtitle">The S.I.G.I.T</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="All the Time.mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 8 ================= -->
+
+        <div class="box">
+
+            <img src="thejeblogs.jpeg" alt="8">
+
+            <h2>The Jeblogs</h2>
+
+            <p>
+               The Jeblogs adalah band rock asal Klaten, Jawa Tengah, Indonesia yang terbentuk sekitar 2016. 
+                Band ini berawal dari perkumpulan Karang Taruna Galur Manggala di Desa Jeblog. Nama “The Jeblogs” sendiri diambil dari nama desa tersebut.
+             Saat ini, The Jeblogs dikenal beranggotakan Amir M (vokal), Valentino Mahoni (gitar), Dani Ardian (drum), Ryan Ramadhan (bass), dan Febrianto Prima (gitar).
+              Musik mereka berada dalam spektrum rock, dengan pengaruh punk, garage, hingga alternative rock.
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Sambutlah</div>
+                        <div class="music-subtitle">The Jeblogs</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Sambutlah.mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 9 ================= -->
+
+        <div class="box">
+
+            <img src="feast.jpg" alt="Foto 9">
+
+            <h2>.Feast</h2>
+
+            <p>
+                .Feast (ditampilkan sebagai .Feast) adalah grup musik rock asal Indonesia 
+               yang beranggotakan Daniel Baskara Putra, Adnan Satyanugraha Putra, Dicky Renanda 
+               Putra, dan Fadli Fikriawan Wibowo.
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Nina</div>
+                        <div class="music-subtitle">.Feast</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="Feast - Nina (Official Lyric Video).mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOTO 10 ================= -->
+
+        <div class="box">
+
+            <img src="TheChangcuters-group-BG-02.jpg" alt="Foto 10">
+
+            <h2>The Changcuters</h2>
+
+            <p>
+                The Changcuters adalah grup musik rock and roll Indonesia yang dibentuk 
+               pada 19 September 2004 di Bandung, Jawa Barat. Band ini beranggotakan Mohammad Tria 
+               Ramadhani (vokal), Muhammad Iqbal (gitar), Arlanda Ghazali Langitan (gitar), Dipa Nandastyra Hasibuan (bass), 
+               dan Erick Nindyoastomo (drum).
+            </p>
+
+            <div class="music">
+
+                <div class="music-info">
+
+                    <div class="music-icon">🎵</div>
+
+                    <div>
+                        <div class="music-title">Hijrah ke London</div>
+                        <div class="music-subtitle">The Changcuters</div>
+                    </div>
+
+                </div>
+
+                <audio controls>
+                    <source src="The Changcuters - Hijrah ke London (Official Lyric Video).mp3" type="audio/mpeg">
+                </audio>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+
+    <button class="top-button" onclick="goTop()">
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function scrollDown() {
+
+            window.scrollBy({
+                top: 600,
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function goTop() {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+    </script>
+
+    <footer>
+        <p>BYAN SURFING</p>
+    </footer>
+
+</body>
+</html>
